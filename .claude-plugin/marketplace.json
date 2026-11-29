@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "next-on-workers",
+  "description": "Next.js + Tailwind on Cloudflare Workers: no surprise resources, a preview in workerd, and a live check of page, styles, and build ID.",
+  "owner": {
+    "name": "Rob"
+  },
+  "plugins": [
+    {
+      "name": "next-on-workers",
+      "description": "Set up OpenNext, pick the cache, preview in the Workers runtime, decide who can open it, deploy one commit, and prove it is live.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

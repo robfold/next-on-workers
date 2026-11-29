@@ -1,0 +1,23 @@
+// Wrangler config for a Next.js app on Cloudflare Workers with OpenNext.
+// Copy to the project root as wrangler.jsonc and replace every <...>.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The Worker name. It is also the label in <name>.<subdomain>.workers.dev.
+  "name": "<worker-name>",
+  // The account this app belongs to. It must match `npx wrangler whoami`.
+  "account_id": "<account-id>",
+  "main": ".open-next/worker.js",
+  // Today's date when you create the file. Raise it on purpose, then preview again.
+  "compatibility_date": "<YYYY-MM-DD>",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  // Off until the user decides who may open the app. Wrangler's default is on.
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true }
+  // When the user agrees to a public domain (the zone must be in this account):
+  // , "routes": [{ "pattern": "app.example.com", "custom_domain": true }]
+}

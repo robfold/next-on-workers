@@ -1,0 +1,4 @@
+interface:
+  display_name: "Next on Workers"
+  short_description: "Ship Next.js + Tailwind to Cloudflare Workers, proven live"
+  default_prompt: "Use $next-on-workers to publish this Next.js app to Cloudflare Workers and prove the live URL serves this build."

@@ -1,0 +1,10 @@
+{
+  "name": "next-on-workers",
+  "version": "0.1.0",
+  "description": "Publish a Next.js + Tailwind CSS app to Cloudflare Workers with OpenNext, and prove the live URL serves this build.",
+  "author": {
+    "name": "Rob"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/robfold/next-on-workers"
+}
