@@ -1,5 +1,5 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "next-on-workers",
   "description": "Next.js + Tailwind on Cloudflare Workers: no surprise resources, a preview in workerd, and a live check of page, styles, and build ID.",
   "owner": {
