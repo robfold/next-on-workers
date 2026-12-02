@@ -6,5 +6,6 @@
     "name": "Rob"
   },
   "license": "MIT",
-  "repository": "https://github.com/robfold/next-on-workers"
+  "repository": "https://github.com/robfold/next-on-workers",
+  "homepage": "https://github.com/robfold/next-on-workers#readme"
 }
