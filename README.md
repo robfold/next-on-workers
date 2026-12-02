@@ -76,6 +76,12 @@ The skill:
 7. Checks the live host for the build ID, a Tailwind class, and dynamic text, and confirms the version serves all traffic.
 8. Writes the deploy block into your README and reads it back, with what was not checked.
 
+## Testing
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 ## Sources
 
 The rules come from Next.js apps deployed to Workers with OpenNext and from a probe app that checked each claim on Next.js 16.4.6, `@opennextjs/cloudflare` 1.20.19, and Wrangler 4.169.1, against the OpenNext, Cloudflare Workers, and Next.js docs. [sources.md](skills/next-on-workers/references/sources.md) lists what happened, what was set in advance, and what was not run.

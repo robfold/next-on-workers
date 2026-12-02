@@ -76,6 +76,12 @@ $next-on-workers 이 Next.js + Tailwind 앱을 app.example.com으로 Cloudflare 
 7. 공개 주소에서 빌드 ID, Tailwind 클래스, 동적 문구를 확인하고, 새 버전이 트래픽을 모두 받는지 확인합니다.
 8. README에 배포 기록을 쓰고, 확인하지 못한 것과 함께 읽어 줍니다.
 
+## 시험
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 ## 출처
 
 규칙의 바탕은 OpenNext로 Workers에 올린 Next.js 앱들과 시험 앱입니다. 시험 앱은 Next.js 16.4.6, `@opennextjs/cloudflare` 1.20.19, Wrangler 4.169.1에서 주장마다 확인했습니다. 대조한 문서는 OpenNext, Cloudflare Workers, Next.js 문서입니다. [sources.ko.md](skills/next-on-workers/references/sources.ko.md)에 일어난 일, 미리 정한 것, 돌려 보지 않은 것을 적었습니다.
